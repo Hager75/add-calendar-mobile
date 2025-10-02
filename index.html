@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="icon" href="./images/logo.svg" type="image/x-icon" />
+    <title>Add to calendar</title>
+    <style type="text/css">
+        body {
+            font-family: Arial, sans-serif !important;
+        }
+
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column !important;
+                align-items: center !important;
+            }
+        }
+
+        @media screen and (max-width: 630px) {
+            .banner {
+                padding: 0 !important;
+            }
+        }
+
+        .banner {
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: center;
+            height: 60px;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+            -ms-flex-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            width: 100%;
+            max-width: 100%;
+            margin: 4rem 0 2rem;
+        }
+
+        .container {
+            display: flex;
+            align-items: stretch;
+            justify-content: space-around;
+            padding: 0 3rem;
+            gap: 2rem;
+        }
+
+        .reminder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            border: 1px solid #0073b7;
+            padding: 2rem;
+            width: 100%;
+            border-radius: 1rem;
+        }
+
+        .reminder__title {
+            text-align: center;
+        }
+
+        .reminder__btn button {
+            background-color: #4285f4;
+            display: flex;
+            align-items: center;
+            width: fit-content;
+            border-radius: 50px;
+            color: #ffffff !important;
+            font-weight: bold !important;
+            text-align: center !important;
+            text-decoration: none !important;
+            padding: 0.5rem;
+            cursor: pointer;
+            border: 1px solid #4285f4;
+            font-size: 0.9rem;
+        }
+
+        .reminder__btn span {
+            margin: 0 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="banner" style="background-image: url('./images/logo.svg')"></div>
+    <div class="container">
+        <div class="reminder__3month reminder">
+            <h3 class="reminder__title">
+                A Reminder to Fill your Repatha Prescription
+            </h3>
+            <div class="reminder__btn">
+  <a href="/.netlify/functions/calendar?title=Repatha%20Prescription&description=Refill%20your%20prescription&interval=3&freqUnit=MONTHS">
+
+                <button id="three-month-link">
+                    <span>Add to Calendar</span>
+                </button>
+                </a>
+            </div>
+        </div>
+        <div class="reminder__2week reminder">
+            <h3 class="reminder__title">A Reminder to your Repatha Dose</h3>
+            <div class="reminder__btn">
+  <a href="/.netlify/functions/calendar?title=Repatha%20Dose&description=Take%20your%20dose&interval=2&freqUnit=WEEKS">
+                <button id="two-week-link">
+                    <span>Add to Calendar</span>
+                </button>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+
+
+</html>
